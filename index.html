@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drift — Granular Scrub Instrument</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+            background: #0a0a0b;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 600px;
+            padding: 80px 24px 60px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 42px;
+            font-weight: 200;
+            letter-spacing: 12px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        .tagline {
+            font-size: 15px;
+            font-weight: 300;
+            color: rgba(255,255,255,0.5);
+            letter-spacing: 1px;
+            margin-bottom: 48px;
+        }
+        .description {
+            font-size: 16px;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.65);
+            margin-bottom: 48px;
+            text-align: left;
+        }
+        .features {
+            text-align: left;
+            margin-bottom: 48px;
+        }
+        .features h2 {
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.4);
+            margin-bottom: 16px;
+        }
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+        .features li {
+            font-size: 15px;
+            color: rgba(255,255,255,0.6);
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+        .links {
+            margin-top: 32px;
+        }
+        .links a {
+            display: inline-block;
+            color: rgba(255,255,255,0.45);
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 1px;
+            padding: 8px 16px;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 6px;
+            margin: 4px;
+            transition: all 0.2s;
+        }
+        .links a:hover {
+            color: rgba(255,255,255,0.7);
+            border-color: rgba(255,255,255,0.25);
+        }
+        footer {
+            margin-top: auto;
+            padding: 24px;
+            font-size: 12px;
+            color: rgba(255,255,255,0.25);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Drift</h1>
+        <p class="tagline">granular scrub instrument</p>
+
+        <div class="description">
+            <p>Record any sound, then play it back by dragging across a reactive 3D terrain. Your finger position scrubs through the sample while a granular engine scatters overlapping grains around the playhead. Two fingers create two independent sound clouds.</p>
+        </div>
+
+        <div class="features">
+            <h2>Features</h2>
+            <ul>
+                <li>Record samples up to 10 seconds from the microphone</li>
+                <li>Granular synthesis with real-time scrub control</li>
+                <li>Multitouch &mdash; two fingers, two independent voices</li>
+                <li>Reactive 3D terrain generated from your waveform</li>
+                <li>On-device sound classification for auto-naming</li>
+                <li>Idle breathing animation &mdash; the surface is always alive</li>
+            </ul>
+        </div>
+
+        <div class="links">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="support.html">Support</a>
+        </div>
+    </div>
+    <footer>&copy; 2025 Consumer Therapy</footer>
+</body>
+</html>
